@@ -1,3 +1,5 @@
+![SO WHAT 品牌封面](./profile-banner.svg)
+
 # SO WHAT
 
 *Practical tools. Creative experiments.*
@@ -7,6 +9,8 @@
 ## 01 / 实用工具 · Automation
 
 表格匹配、数据校验、文档处理。
+
+![从表格流程过渡到创意波形的插图](./profile-divider.svg)
 
 ## 02 / 创意实验 · Creative Coding
 
