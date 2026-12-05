@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title">
+<title id="title">SO WHAT studio banner</title>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0a1524"/><stop offset="1" stop-color="#12364a"/></linearGradient>
+<linearGradient id="wire" x2="1" y2="1"><stop stop-color="#68f0d6"/><stop offset="1" stop-color="#64a9ff"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#83e1e5" stroke-opacity=".13"/></pattern>
+<clipPath id="edge"><rect width="1200" height="320" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#edge)">
+<rect width="1200" height="320" fill="url(#bg)"/>
+<path d="M700 0H1200V320H700Z" fill="url(#grid)"/>
+<path d="M692 0V320" stroke="#527b90" stroke-opacity=".46"/>
+<path d="M56 57h31m-31 0v29m1088 177h-31m31 0v-29" stroke="#6feacc" fill="none" stroke-width="2"/>
+<text x="58" y="122" fill="#79f0d9" font-family="monospace" font-size="23" letter-spacing="4">TOOLS / EXPERIMENTS</text>
+<text x="54" y="220" fill="#f5faff" font-family="system-ui, sans-serif" font-size="94" font-weight="800" letter-spacing="2">SO WHAT</text>
+<path d="M60 250H390" stroke="#537489" stroke-width="2"/><path d="M60 250H123" stroke="#79f0d9" stroke-width="3"/>
+<g stroke="url(#wire)" fill="none" stroke-width="3" stroke-linejoin="round">
+<path d="m927 54 141 72-141 73-141-73z" fill="#1d7b86" fill-opacity=".28"/>
+<path d="m786 126v73l141 70 141-70v-73M927 199v70M786 161l141 73 141-73"/>
+<path d="m858 89 141 73M999 89l-141 73" stroke-opacity=".55"/>
+<path d="M927 54V28m141 98h62m-344 0h-45m186 143v25" stroke-opacity=".62" stroke-dasharray="5 6"/>
+</g>
+<g fill="#9bffe7"><circle cx="927" cy="54" r="5"/><circle cx="1068" cy="126" r="5"/><circle cx="786" cy="126" r="5"/><circle cx="927" cy="199" r="5"/><circle cx="927" cy="269" r="5"/></g>
+</g>
+</svg>
